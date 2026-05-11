@@ -1,0 +1,38 @@
+.registerContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.registerBox__registerContainer {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  border: 1px solid #dee2e6;
+  border-radius: 5px;
+  background-color: #ffffff;
+}
+
+.header__registerBox {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.title__header {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.form__registerContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.formGroup__registerContainer {
+  margin-bottom: 15px;
+}
+
+.btn__registerContainer {
+  margin-top: 10px;
+}

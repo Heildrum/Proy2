@@ -1,0 +1,110 @@
+.container {
+  position: fixed;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  margin-top: 4.5rem;
+  height: calc(100vh - 4.5rem);
+  width: 4rem;
+  background: linear-gradient(180deg, #1a202c 0%, #2d3748 100%);
+  color: white;
+  padding: 1rem 0;
+  top: 0;
+  transition:
+    width 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 0.3s ease;
+  z-index: 1000;
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  will-change: width;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  transform: perspective(1px) translateZ(0);
+}
+
+.container:hover {
+  width: 16rem;
+  background: rgba(26, 32, 44, 0.98);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 8px 0 25px rgba(0, 0, 0, 0.3);
+}
+
+.NavList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.NavLink {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.8rem 1rem;
+  margin: 0 0.5rem;
+  white-space: nowrap;
+  color: #a0aec0;
+  border-radius: 0.8rem;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  position: relative;
+  text-decoration: none;
+}
+
+.NavLink svg {
+  font-size: 1.2rem;
+  min-width: 1.5rem;
+  transition: transform 0.3s ease;
+}
+
+.NavLink:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  transform: translateX(5px);
+}
+
+.NavLink:hover svg {
+  transform: scale(1.1);
+  color: #63b3ed;
+}
+
+/* Estado activo para NavLink */
+:global(.active).NavLink {
+  background: linear-gradient(
+    90deg,
+    rgba(49, 130, 206, 0.2) 0%,
+    rgba(49, 130, 206, 0.05) 100%
+  );
+  color: #63b3ed;
+  font-weight: 600;
+}
+
+:global(.active).NavLink::before {
+  content: "";
+  position: absolute;
+  left: -0.5rem;
+  top: 15%;
+  height: 70%;
+  width: 4px;
+  background: #63b3ed;
+  border-radius: 0 4px 4px 0;
+  box-shadow: 0 0 10px #63b3ed;
+}
+
+:global(.active).NavLink svg {
+  color: #63b3ed;
+}
+
+@media (max-width: 768px) {
+  .container {
+    width: 0;
+    margin-top: 3.5rem;
+    height: calc(100vh - 3.5rem);
+  }
+  .container:hover {
+    width: 14rem;
+  }
+}

@@ -1,0 +1,178 @@
+.container {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  background: linear-gradient(135deg, #f6f9fc 0%, #eef2f7 100%);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.titleArea h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0;
+}
+
+.titleArea p {
+  font-size: 1rem;
+  color: #718096;
+  margin-top: 0.4rem;
+}
+
+/* SEARCH AREA */
+.searchWrapper {
+  background: white;
+  padding: 0.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 450px;
+  border: 1px solid #e2e8f0;
+  transition: all 0.3s ease;
+}
+
+.searchWrapper:focus-within {
+  border-color: #3182ce;
+  box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.15);
+}
+
+/* TABLE STYLING */
+.tableContainer {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  overflow: visible;
+}
+
+.productInfo {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.thumbnail {
+  width: 50px;
+  height: 50px;
+  border-radius: 0.8rem;
+  object-fit: contain;
+  background: #f7fafc;
+  border: 1px solid #edf2f7;
+  padding: 4px;
+}
+
+.productTitle {
+  font-weight: 600;
+  color: #2d3748;
+  font-size: 0.95rem;
+  max-width: 350px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.priceTag {
+  font-weight: 700;
+  color: #2d3748;
+  font-family: inherit;
+}
+
+.stockBadge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.6rem;
+  font-weight: 600;
+  font-size: 0.85rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.stockLow {
+  background: #fff5f5;
+  color: #c53030;
+}
+
+.stockGood {
+  background: #f0fff4;
+  color: #38a169;
+}
+
+.statusBadge {
+  padding: 0.3rem 0.7rem;
+  border-radius: 2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.statusActive {
+  background: #c6f6d5;
+  color: #2f855a;
+}
+
+.statusPaused {
+  background: #edf2f7;
+  color: #4a5568;
+}
+
+/* ACTIONS */
+.actionBtn {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.6rem;
+  border: 1px solid #e2e8f0;
+  background: white;
+  color: #4a5568;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.actionBtn:hover {
+  background: #edf2f7;
+  color: #3182ce;
+  border-color: #cbd5e0;
+}
+
+.btnEdit:hover {
+  color: #3182ce;
+  background: #ebf8ff;
+}
+
+.btnPause:hover {
+  color: #dd6b20;
+  background: #fffaf0;
+}
+
+.btnPlay:hover {
+  color: #38a169;
+  background: #f0fff4;
+}
+
+@media (max-width: 1024px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .searchWrapper {
+    max-width: 100%;
+  }
+}
